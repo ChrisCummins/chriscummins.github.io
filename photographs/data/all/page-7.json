@@ -1,8 +1,132 @@
 {
   "page": 7,
-  "total_pages": 7,
+  "total_pages": 8,
   "collection": "all",
   "photos": [
+    {
+      "title": "Abandoned Study III",
+      "slug": "246",
+      "description": "",
+      "date": "2024-04-21T00:00:00-07:00",
+      "collection": "California - Eastern Sierra",
+      "location": "Eastern Sierra, California",
+      "metadata": {
+        "date_photographed": "2024-04-20",
+        "film_size": "8x10\"",
+        "development": "N",
+        "focal_length": "10\"",
+        "aperture": "f/25",
+        "shutter_speed": "1/15",
+        "filters": [
+          "yellow"
+        ]
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/246.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/246.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/246.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/246.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/246.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/246.jpg",
+        "display_width": 1680,
+        "display_height": 1335
+      },
+      "url": "https://chriscummins.cc/photographs/246/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Abandoned Study II",
+      "slug": "243",
+      "description": "",
+      "date": "2024-04-20T00:00:00-07:00",
+      "collection": "California - Eastern Sierra",
+      "location": "Eastern Sierra, California",
+      "metadata": {
+        "date_photographed": "2024-04-20",
+        "film_size": "8x10\"",
+        "development": "N-1",
+        "focal_length": "12\"",
+        "aperture": "f/90",
+        "shutter_speed": "",
+        "filters": [
+          "yellow"
+        ]
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/243.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/243.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/243.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/243.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/243.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/243.jpg",
+        "display_width": 1349,
+        "display_height": 1680
+      },
+      "url": "https://chriscummins.cc/photographs/243/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Virginia Creek",
+      "slug": "239",
+      "description": "",
+      "date": "2024-04-19T00:00:00-07:00",
+      "collection": "California - Eastern Sierra",
+      "location": "Eastern Sierra, California",
+      "metadata": {
+        "date_photographed": "2024-04-19",
+        "film_size": "8x10\"",
+        "development": "N+1",
+        "focal_length": "18\"",
+        "aperture": "f/40",
+        "shutter_speed": "1/4",
+        "filters": ""
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/239.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/239.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/239.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/239.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/239.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/239.jpg",
+        "display_width": 1349,
+        "display_height": 1680
+      },
+      "url": "https://chriscummins.cc/photographs/239/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Bristlecone Pine Knot II",
+      "slug": "225",
+      "description": "",
+      "date": "2024-04-18T00:00:00-07:00",
+      "collection": "California - Eastern Sierra",
+      "location": "White Mountains, California",
+      "metadata": {
+        "date_photographed": "2024-04-18",
+        "film_size": "8x10\"",
+        "development": "N+1",
+        "focal_length": "10\"",
+        "aperture": "f/64",
+        "shutter_speed": "1/2",
+        "filters": ""
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/225.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/225.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/225.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/225.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/225.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/225.jpg",
+        "display_width": 1680,
+        "display_height": 1344
+      },
+      "url": "https://chriscummins.cc/photographs/225/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
     {
       "title": "Owens River Gorge",
       "slug": "212",
@@ -182,140 +306,10 @@
       "url": "https://chriscummins.cc/photographs/158/",
       "shop_enabled": false,
       "shop_url": null
-    },
-    {
-      "title": "Zabriskie Textures",
-      "slug": "152",
-      "description": "",
-      "date": "2024-03-13T00:00:00-07:00",
-      "collection": "California - Death Valley",
-      "location": "Death Valley, California",
-      "metadata": {
-        "date_photographed": "2024-03-13",
-        "film_size": "8x10\"",
-        "development": "N",
-        "focal_length": "18\"",
-        "aperture": "f/25",
-        "shutter_speed": "1/8",
-        "filters": [
-          "yellow"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/152.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/152.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/152.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/152.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/152.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/152.jpg",
-        "display_width": 1680,
-        "display_height": 1370
-      },
-      "url": "https://chriscummins.cc/photographs/152/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Abandoned Study I",
-      "slug": "156",
-      "description": "",
-      "date": "2024-03-13T00:00:00-07:00",
-      "collection": "California - Death Valley",
-      "location": "Death Valley, California",
-      "metadata": {
-        "date_photographed": "2024-03-13",
-        "film_size": "8x10\"",
-        "development": "N+1",
-        "focal_length": "12\"",
-        "aperture": "f/8",
-        "shutter_speed": "1/125",
-        "filters": [
-          "red"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/156.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/156.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/156.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/156.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/156.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/156.jpg",
-        "display_width": 1680,
-        "display_height": 1370
-      },
-      "url": "https://chriscummins.cc/photographs/156/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Cottonball Basin",
-      "slug": "142",
-      "description": "",
-      "date": "2024-03-11T00:00:00-07:00",
-      "collection": "California - Death Valley",
-      "location": "Death Valley, California",
-      "metadata": {
-        "date_photographed": "2024-03-11",
-        "film_size": "8x10\"",
-        "development": "N",
-        "focal_length": "12\"",
-        "aperture": "f/36",
-        "shutter_speed": "1/15",
-        "filters": [
-          "yellow",
-          "0.6ND soft grad"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/142.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/142.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/142.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/142.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/142.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/142.jpg",
-        "display_width": 1680,
-        "display_height": 1342
-      },
-      "url": "https://chriscummins.cc/photographs/142/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "El Capitan, Morning Mist",
-      "slug": "123",
-      "description": "",
-      "date": "2024-02-01T00:00:00-08:00",
-      "collection": "California - Yosemite",
-      "location": "Yosemite Valley, California",
-      "metadata": {
-        "date_photographed": "2024-02-01",
-        "film_size": "8x10\"",
-        "development": "N",
-        "focal_length": "12\"",
-        "aperture": "f/40",
-        "shutter_speed": "1 sec",
-        "filters": [
-          "yellow",
-          "0.6ND soft grad"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/123.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/123.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/123.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/123.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/123.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/123.jpg",
-        "display_width": 1367,
-        "display_height": 1680
-      },
-      "url": "https://chriscummins.cc/photographs/123/",
-      "shop_enabled": false,
-      "shop_url": null
     }
   ],
-  "has_next": false,
+  "has_next": true,
   "has_previous": true,
-  "next_page": null,
+  "next_page": 8,
   "previous_page": 6
 }

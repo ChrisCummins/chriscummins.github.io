@@ -1,8 +1,132 @@
 {
   "page": 3,
-  "total_pages": 7,
+  "total_pages": 8,
   "collection": "all",
   "photos": [
+    {
+      "title": "Sunrise, Owens Valley",
+      "slug": "219",
+      "description": "",
+      "date": "2025-10-20T00:00:00-07:00",
+      "collection": "California - Eastern Sierra",
+      "location": "Owens Valley, California",
+      "metadata": {
+        "date_photographed": "2024-04-18",
+        "film_size": "8x10\"",
+        "development": "N-1",
+        "focal_length": "10\"",
+        "aperture": "f/40",
+        "shutter_speed": "1/4",
+        "filters": ""
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/219.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/219.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/219.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/219.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/219.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/219.jpg",
+        "display_width": 1340,
+        "display_height": 1680
+      },
+      "url": "https://chriscummins.cc/photographs/219/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Scattered Light on Bridalveil Fall",
+      "slug": "618",
+      "description": "",
+      "date": "2025-05-12T00:00:00-07:00",
+      "collection": "California - Yosemite",
+      "location": "Yosemite, California",
+      "metadata": {
+        "date_photographed": "2025-05-12",
+        "film_size": "8x10\"",
+        "development": "N+1",
+        "focal_length": "24\"",
+        "aperture": "f/45",
+        "shutter_speed": "1/4",
+        "filters": [
+          "yellow"
+        ]
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/618.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/618.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/618.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/618.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/618.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/618.jpg",
+        "display_width": 1680,
+        "display_height": 1344
+      },
+      "url": "https://chriscummins.cc/photographs/618/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Soberanes Canyon Trail",
+      "slug": "587",
+      "description": "",
+      "date": "2025-03-27T00:00:00-07:00",
+      "collection": "California - Coast",
+      "location": "Big Sur, California",
+      "metadata": {
+        "date_photographed": "2025-03-27",
+        "film_size": "8x10\"",
+        "development": "N+3",
+        "focal_length": "18\"",
+        "aperture": "f/64",
+        "shutter_speed": "3s",
+        "filters": [
+          "orange"
+        ]
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/587.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/587.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/587.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/587.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/587.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/587.jpg",
+        "display_width": 1680,
+        "display_height": 1344
+      },
+      "url": "https://chriscummins.cc/photographs/587/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
+    {
+      "title": "Great Sur Vista",
+      "slug": "595",
+      "description": "",
+      "date": "2025-03-27T00:00:00-07:00",
+      "collection": "California - Coast",
+      "location": "Big Sur, California",
+      "metadata": {
+        "date_photographed": "2025-03-27",
+        "film_size": "8x10\"",
+        "development": "N+3",
+        "focal_length": "24\"",
+        "aperture": "f/22",
+        "shutter_speed": "1/8",
+        "filters": ""
+      },
+      "images": {
+        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/595.webp",
+        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/595.jpg",
+        "display": "https://chriscummins.cc/static/photographs/gallery/595.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/595.jpg",
+        "full": "https://chriscummins.cc/static/photographs/full/595.webp",
+        "full_fallback": "https://chriscummins.cc/static/photographs/full/595.jpg",
+        "display_width": 1344,
+        "display_height": 1680
+      },
+      "url": "https://chriscummins.cc/photographs/595/",
+      "shop_enabled": false,
+      "shop_url": null
+    },
     {
       "title": "Lungs of the Planet",
       "slug": "573",
@@ -66,7 +190,7 @@
       "shop_url": "https://chriscummins.cc/shop/564/"
     },
     {
-      "title": "US-50, the Loneliest Road",
+      "title": "US-50, The Loneliest Road",
       "slug": "546",
       "description": "",
       "date": "2025-03-06T00:00:00-08:00",
@@ -186,126 +310,6 @@
       "url": "https://chriscummins.cc/photographs/519/",
       "shop_enabled": true,
       "shop_url": "https://chriscummins.cc/shop/519/"
-    },
-    {
-      "title": "Dunes II",
-      "slug": "521",
-      "description": "",
-      "date": "2025-02-27T00:00:00-08:00",
-      "collection": "California - Death Valley",
-      "location": "Death Valley, California",
-      "metadata": {
-        "date_photographed": "2025-02-27",
-        "film_size": "8x10\"",
-        "development": "N+1",
-        "focal_length": "18\"",
-        "aperture": "f/64",
-        "shutter_speed": "1/8",
-        "filters": ""
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/521.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/521.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/521.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/521.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/521.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/521.jpg",
-        "display_width": 1680,
-        "display_height": 1344
-      },
-      "url": "https://chriscummins.cc/photographs/521/",
-      "shop_enabled": true,
-      "shop_url": "https://chriscummins.cc/shop/521/"
-    },
-    {
-      "title": "Sand Study I",
-      "slug": "509",
-      "description": "",
-      "date": "2025-02-26T00:00:00-08:00",
-      "collection": "California - Death Valley",
-      "location": "Death Valley, California",
-      "metadata": {
-        "date_photographed": "2025-02-26",
-        "film_size": "8x10\"",
-        "development": "N+4",
-        "focal_length": "12\"",
-        "aperture": "f/32",
-        "shutter_speed": "1/8",
-        "filters": ""
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/509.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/509.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/509.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/509.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/509.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/509.jpg",
-        "display_width": 1344,
-        "display_height": 1680
-      },
-      "url": "https://chriscummins.cc/photographs/509/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Seascape with Boat",
-      "slug": "479",
-      "description": "",
-      "date": "2025-02-15T00:00:00-08:00",
-      "collection": "California - Coast",
-      "location": "Mendocino, California",
-      "metadata": {
-        "date_photographed": "2025-02-15",
-        "film_size": "8x10\"",
-        "development": "N+2",
-        "focal_length": "24\"",
-        "aperture": "f/40",
-        "shutter_speed": "1/60",
-        "filters": ""
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/479.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/479.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/479.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/479.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/479.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/479.jpg",
-        "display_width": 1680,
-        "display_height": 1344
-      },
-      "url": "https://chriscummins.cc/photographs/479/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Agave Study I",
-      "slug": "466",
-      "description": "",
-      "date": "2025-01-10T00:00:00-08:00",
-      "collection": "California",
-      "location": "Isleton, California",
-      "metadata": {
-        "date_photographed": "2025-01-10",
-        "film_size": "8x10\"",
-        "development": "N+1",
-        "focal_length": "18\"",
-        "aperture": "f/128",
-        "shutter_speed": "1s",
-        "filters": ""
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/466.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/466.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/466.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/466.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/466.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/466.jpg",
-        "display_width": 1680,
-        "display_height": 1344
-      },
-      "url": "https://chriscummins.cc/photographs/466/",
-      "shop_enabled": false,
-      "shop_url": null
     }
   ],
   "has_next": true,

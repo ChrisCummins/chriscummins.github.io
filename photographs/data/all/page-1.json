@@ -1,8 +1,64 @@
 {
   "page": 1,
-  "total_pages": 7,
+  "total_pages": 8,
   "collection": "all",
   "photos": [
+    {
+      "title": "Data Cables",
+      "slug": "drop-2026-12-1",
+      "collection": "all",
+      "location": "Emery County, Utah",
+      "photographed": "October 2026",
+      "print_url": "https://chriscummins.cc/shop/2026/12/1/",
+      "images": {
+        "display": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-1.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-1.jpg",
+        "display_width": 1680,
+        "display_height": 1324
+      }
+    },
+    {
+      "title": "Saloon Staircase",
+      "slug": "drop-2026-12-2",
+      "collection": "all",
+      "location": "Livingston, Montana",
+      "photographed": "September 2026",
+      "print_url": "https://chriscummins.cc/shop/2026/12/2/",
+      "images": {
+        "display": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-2.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-2.jpg",
+        "display_width": 1680,
+        "display_height": 1323
+      }
+    },
+    {
+      "title": "Two Trees",
+      "slug": "drop-2026-12-3",
+      "collection": "all",
+      "location": "Partington Cove, California",
+      "photographed": "March 2025",
+      "print_url": "https://chriscummins.cc/shop/2026/12/3/",
+      "images": {
+        "display": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-3.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-3.jpg",
+        "display_width": 1680,
+        "display_height": 1322
+      }
+    },
+    {
+      "title": "Saguaro & Moon",
+      "slug": "drop-2026-12-4",
+      "collection": "all",
+      "location": "Tucson, Arizona",
+      "photographed": "October 2026",
+      "print_url": "https://chriscummins.cc/shop/2026/12/4/",
+      "images": {
+        "display": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-4.webp",
+        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/drop-2026-12-4.jpg",
+        "display_width": 1323,
+        "display_height": 1680
+      }
+    },
     {
       "title": "Dunes IV",
       "slug": "743",
@@ -182,132 +238,6 @@
         "display_height": 1344
       },
       "url": "https://chriscummins.cc/photographs/643/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Crater Lake, Winter Morning",
-      "slug": "796",
-      "description": "<p>I made this on the final morning of my first photo trip of 2026. The challenge\nwas working in high wind, too much to use a focusing cloth, and without a stable\nbase to set up my tripod.</p>\n<p>At the time I made this image I didn't expect much from it, I just wanted a\n\"souvenir\" to remember a fun but challenging 8 mile hike. However, it's been a\nnice negative to work with and I'm enjoying the potential for making big prints\nof this.</p>",
-      "date": "2026-02-01T00:00:00-08:00",
-      "collection": "Oregon",
-      "location": "Crater Lake, Oregon",
-      "metadata": {
-        "date_photographed": "2026-01-27",
-        "film_size": "8x10\"",
-        "development": "N+2",
-        "focal_length": "9\"",
-        "aperture": "f/16",
-        "shutter_speed": "1/60",
-        "filters": [
-          "yellow"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/796.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/796.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/796.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/796.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/796.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/796.jpg",
-        "display_width": 1680,
-        "display_height": 1344
-      },
-      "url": "https://chriscummins.cc/photographs/796/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Silver Peak Road",
-      "slug": "685",
-      "description": "",
-      "date": "2026-01-01T00:00:00-08:00",
-      "collection": "Nevada",
-      "location": "Silver Peak, Nevada",
-      "metadata": {
-        "date_photographed": "2025-10-08",
-        "film_size": "8x10\"",
-        "development": "N+3",
-        "focal_length": "12\"",
-        "aperture": "f/36",
-        "shutter_speed": "1/15",
-        "filters": [
-          "orange"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/685.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/685.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/685.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/685.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/685.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/685.jpg",
-        "display_width": 1352,
-        "display_height": 1680
-      },
-      "url": "https://chriscummins.cc/photographs/685/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Rock Face",
-      "slug": "679",
-      "description": "",
-      "date": "2025-12-20T00:00:00-08:00",
-      "collection": "California - Eastern Sierra",
-      "location": "Westgard Pass, California",
-      "metadata": {
-        "date_photographed": "2025-10-07",
-        "film_size": "8x10\"",
-        "development": "N+3",
-        "focal_length": "18\"",
-        "aperture": "f/90",
-        "shutter_speed": "15 sec",
-        "filters": ""
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/679.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/679.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/679.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/679.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/679.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/679.jpg",
-        "display_width": 1680,
-        "display_height": 1352
-      },
-      "url": "https://chriscummins.cc/photographs/679/",
-      "shop_enabled": false,
-      "shop_url": null
-    },
-    {
-      "title": "Mushroom Cloud, Nevada Test Site",
-      "slug": "687",
-      "description": "",
-      "date": "2025-12-19T00:00:00-08:00",
-      "collection": "Nevada",
-      "location": "Rachel, Nevada",
-      "metadata": {
-        "date_photographed": "2025-10-09",
-        "film_size": "8x10\"",
-        "development": "N+2",
-        "focal_length": "18\"",
-        "aperture": "f/29",
-        "shutter_speed": "1/15",
-        "filters": [
-          "orange"
-        ]
-      },
-      "images": {
-        "thumbnail": "https://chriscummins.cc/static/photographs/thumbnail/687.webp",
-        "thumbnail_fallback": "https://chriscummins.cc/static/photographs/thumbnail/687.jpg",
-        "display": "https://chriscummins.cc/static/photographs/gallery/687.webp",
-        "display_fallback": "https://chriscummins.cc/static/photographs/gallery/687.jpg",
-        "full": "https://chriscummins.cc/static/photographs/full/687.webp",
-        "full_fallback": "https://chriscummins.cc/static/photographs/full/687.jpg",
-        "display_width": 1680,
-        "display_height": 1352
-      },
-      "url": "https://chriscummins.cc/photographs/687/",
       "shop_enabled": false,
       "shop_url": null
     }
