@@ -1,15 +1,15 @@
 class InfiniteScroll{constructor(options={}){this.container=options.container||document.querySelector('.photographs-list');this.sentinel=options.sentinel||document.getElementById('scroll-sentinel');this.loadingIndicator=options.loadingIndicator||document.getElementById('loading-indicator');this.paginationElement=options.paginationElement||document.querySelector('.pagination');this.paginationOriginalDisplay=this.paginationElement?this.paginationElement.style.display||'':'';const pageInfo=document.querySelector('.page-info');if(pageInfo){const pageMatch=pageInfo.textContent.match(/Page (\d+) of (\d+)/);this.currentPage=pageMatch?parseInt(pageMatch[1]):1;this.totalPages=pageMatch?parseInt(pageMatch[2]):1;}else{this.currentPage=1;this.totalPages=1;}
-this.collectionName=this.getCollectionName();this.isLoading=false;this.hasMore=this.currentPage<this.totalPages;this.retryCount=0;this.maxRetries=3;this.monthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];this.jsonBasePath='/photographs/data';this.siteUrl=this.getSiteUrl();this.cache=this.initializeCache();if(this.shouldInitialize()){this.init();}}
+this.siteUrl=this.getSiteUrl();this.collectionName=this.getCollectionName();this.isLoading=false;this.hasMore=this.currentPage<this.totalPages;this.retryCount=0;this.maxRetries=3;this.monthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];this.jsonBasePath='/photographs/data';this.cache=this.initializeCache();if(this.shouldInitialize()){this.init();}}
 shouldInitialize(){if(!this.hasMore){return false;}
 if(!this.container||!this.sentinel){console.warn('InfiniteScroll: Required elements not found');return false;}
 return true;}
-getCollectionName(){const pathParts=window.location.pathname.split('/').filter(p=>p);if(pathParts.length>=2&&pathParts[0]==='photographs'){if(!isNaN(pathParts[1])){return'all';}
+getCollectionName(){const rootPath=new URL(this.siteUrl+'/').pathname;const pathParts=window.location.pathname.slice(rootPath.length).split('/').filter(p=>p);if(pathParts.length>=2&&pathParts[0]==='photographs'){if(!isNaN(pathParts[1])){return'all';}
 const collectionParts=[];for(let i=1;i<pathParts.length;i++){if(!isNaN(pathParts[i])){break;}
 collectionParts.push(pathParts[i]);}
 if(collectionParts.length>0){return collectionParts.join('/');}}
 return'all';}
-getSiteUrl(){const link=document.querySelector('a[href*="/photographs/"]');if(link){const url=new URL(link.href);return url.origin;}
-return window.location.origin;}
+getSiteUrl(){const link=document.querySelector('a.navbar-brand');return(link?link.href:window.location.origin).replace(/\/$/,'');}
+siteRelative(url){return typeof url==='string'&&url.startsWith('/')?this.siteUrl+url:url;}
 initializeCache(){try{const cacheKey=`photos_cache_${this.collectionName}`;const cached=sessionStorage.getItem(cacheKey);return cached?JSON.parse(cached):{};}catch(e){console.warn('InfiniteScroll: Cache initialization failed',e);return{};}}
 saveToCache(page,data){try{this.cache[page]=data;const cacheKey=`photos_cache_${this.collectionName}`;sessionStorage.setItem(cacheKey,JSON.stringify(this.cache));}catch(e){console.warn('InfiniteScroll: Cache save failed',e);}}
 init(){this.hidePaginationForInfiniteScroll();this.setupIntersectionObserver();this.preloadNextPage();}
@@ -20,7 +20,7 @@ this.isLoading=true;this.showLoader();const nextPage=this.currentPage+1;try{let 
 this.renderPhotos(data);this.currentPage=nextPage;this.hasMore=data.has_next;this.retryCount=0;if(this.hasMore){this.preloadNextPage();}
 if(!this.hasMore){this.finalizeInfiniteScroll();}}catch(error){console.error('InfiniteScroll: Error loading page',error);this.handleError(error);}finally{this.isLoading=false;this.hideLoader();}}
 async fetchPage(pageNum){const url=`${this.siteUrl}${this.jsonBasePath}/${this.collectionName}/page-${pageNum}.json`;const response=await fetch(url);if(!response.ok){throw new Error(`HTTP ${response.status}: ${response.statusText}`);}
-const data=await response.json();return data;}
+const data=await response.json();(data.photos||[]).forEach(photo=>{['url','shop_url','print_url'].forEach(key=>{photo[key]=this.siteRelative(photo[key]);});Object.keys(photo.images||{}).forEach(key=>{photo.images[key]=this.siteRelative(photo.images[key]);});});return data;}
 async preloadNextPage(){const nextPage=this.currentPage+1;if(nextPage>this.totalPages||this.cache[nextPage]){return;}
 try{const data=await this.fetchPage(nextPage);this.saveToCache(nextPage,data);}catch(error){console.warn('InfiniteScroll: Preload failed (non-critical)',error);}}
 renderPhotos(data){if(!data.photos||data.photos.length===0){console.warn('InfiniteScroll: No photos to render');return;}
